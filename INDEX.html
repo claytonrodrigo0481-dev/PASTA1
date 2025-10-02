@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Grid</title>
+    <style>
+        body {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr); /* 6 colunas de 1fr cada */
+            grid-template-rows: repeat(5, 1fr);    /* 5 linhas de 1fr cada */
+            background-color: aquamarine;
+            gap: 5px;
+            height: 100vh;
+        }
+
+        header {
+            grid-column: 1 / 7; /* ocupa de coluna 1 até 6 */
+            grid-row: 1;
+            background-color: rgb(21, 98, 73);
+        }
+
+        section {
+            grid-column: 1 /2; /* coluna 1 */
+            grid-row: 2 / 7;    /* linhas 2 a 6 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        nav {
+            grid-column: 2 / 6; /* colunas 2 a 5 */
+            grid-row: 2;        /* linha 2 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        #a2 {
+            grid-column: 6;     /* coluna 6 */
+            grid-row: 2;        /* linha 2 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        aside {
+            grid-column: 2;     /* coluna 2 */
+            grid-row: 3;        /* linha 3 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        article {
+            grid-column: 3 / 6; /* colunas 3 a 5 */
+            grid-row: 3;        /* linha 3 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        #a3 {
+            grid-column: 6;     /* coluna 6 */
+            grid-row: 3;        /* linha 3 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        #a4 {
+            grid-column: 2 / 4; /* colunas 2 a 3 */
+            grid-row: 4;        /* linha 4 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        #a5 {
+            grid-column: 4 / 7; /* colunas 4 a 6 */
+            grid-row: 4;        /* linha 4 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        #a6 {
+            grid-column: 2 / 4; /* colunas 2 a 3 */
+            grid-row: 5 / 7;    /* linhas 5 e 6 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        #a7 {
+            grid-column: 4 / 6; /* colunas 4 a 5 */
+            grid-row: 5 / 7;    /* linhas 5 e 6 */
+            background-color: rgb(152, 146, 58);
+        }
+
+        #a8 {
+            grid-column: 6;     /* coluna 6 */
+            grid-row: 5 / 7;    /* linhas 5 e 6 */
+            background-color: rgb(152, 146, 58);
+        }
+    </style>
+</head>
+<body>
+    <header></header>
+    <section></section>
+    <nav></nav>
+    <div id="a2"></div>
+    <aside></aside>
+    <article></article>
+    <div id="a3"></div>
+    <div id="a4"></div>
+    <div id="a5"></div>
+    <div id="a6"></div>
+    <div id="a7"></div>
+    <div id="a8"></div>
+</body>
+</html>
+   
